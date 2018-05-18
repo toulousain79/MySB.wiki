@@ -22,6 +22,7 @@ A simple question, do you know who to connect to your server?
 * **Designed** for **dedicated server** only with **Debian Jessie** _(**Ubuntu** is **not supported**)_
 * You **must** have a **standard Debian kernel** ! If you can not install a **Debian kernel**, then MySB is **not for you**... _(**PVE kernel** are not **supported**)_
 * You must have a **clean dedicated server**.
+* You must use an FQDN host name. that is, **myserver.mydomain.ext**.
 * Encourage me by **following my project** ;-)
 
 ## Features & Services

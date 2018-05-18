@@ -22,6 +22,7 @@ Une question simple, savez-vous qui se connecte à votre serveur ?
 * **Conçu** pour **serveur dédié** uniquement avec **Debian Jessie** _(Ubuntu **N**'est **PAS** pris en charge)_
 * Vous **devez** avoir un **noyau Debian standard**! Si vous ne pouvez pas installer un noyau **standard**, MySB **N**'est **PAS** pour vous... _(les **noyaux PVE** **ne** sont **pas** pris en charge)_
 * Vous devez avoir un serveur dédié **vierge** de toute installation.
+* Vous devez utiliser un nom d'hôte FQDN. c'est à dire sous la forme **monserveur.mondomaine.ext**.
 * Encouragez-moi en **suivant** mon projet ;-)
 
 ## Caractéristiques et services
