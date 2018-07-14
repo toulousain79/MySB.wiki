@@ -4,7 +4,7 @@
 - The installation may take **30** to **60** minutes depending on the services to install and server configuration.
 - The installation runs **completely silently** (_screen_). However, all of the installation logs will be **available in the portal** for the main user.
 - Each time a user is added, it will also receive a confirmation email with a **temporary password**.
-- I do not advise you to take a server with a server with an Atom processor. It works, but the installation may take much longer, taking up to 3 hours ... And the operation of Plex could become complicated.
+- I do not advise you to take a server with a server with an **Atom processor**. It works, but the installation may **take much longer**, taking up to 3 hours ... And the operation of Plex could become complicated.
 - You must have a minimum of 4 Gb but 8 Gb is recommended.
 
 ## Partitioning
