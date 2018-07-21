@@ -18,7 +18,7 @@ Selon les cas, je peux peux fournir un support via TeamViewer ;-)
 
 ## Divers
 
-[Discussion diverses](https://discord.gg/pG2b9hP)
+[Discussions diverses](https://discord.gg/pG2b9hP)
 
 # Support - EN
 
@@ -28,16 +28,16 @@ Depending on the case, I can provide support via TeamViewer ;-)
 
 ## Installation
 
-[Salon about installing MySB](https://discord.gg/WxFvU9q)
+[Salon about installing MySB](https://discord.gg/fqUUGCT)
 
 ## Configuration
 
-[Salon about the configuration of MySB](https://discord.gg/sf58SJp)
+[Salon about the configuration of MySB](https://discord.gg/ysWEYFK)
 
 ## Usage
 
-[Salon about the general use of MySB](https://discord.gg/hEBGydj)
+[Salon about the general use of MySB](https://discord.gg/DWWGEQp)
 
 ## Various
 
-[Various discussion](https://discord.gg/pG2b9hP)
+[Various discussions](https://discord.gg/rHFVcyw)

@@ -20,3 +20,6 @@ Here you will find various guides and best practices for MySB.
 * [OpenVPN](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-OpenVPN)
 * [NextCloud](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-NextCloud)
 * [DNScrypt](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-Renew-DNScrypt-Resolvers)
+
+### Support
+[Support](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-Support)
