@@ -144,3 +144,6 @@ Copyright (c) 2013 toulousain79
 * [OpenVPN](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-OpenVPN)
 * [NextCloud](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-NextCloud)
 * [DNScrypt-proxy](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-Renew-DNScrypt-Resolvers)
+
+### Support
+[Support](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-Blocklists)
