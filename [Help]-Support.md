@@ -4,7 +4,7 @@ Un support est disponible à ceux qui en font la demande via l'application [Disc
 
 Selon les cas, je peux peux fournir un support via TeamViewer ;-)
 
- - [Installation de MySB](https://discord.gg/WxFvU9q)
+ - [Installation de MySB](https://discord.gg/dyDfujH)
  - [Configuration de MySB](https://discord.gg/sf58SJp)
  - [Utilisation générale de MySB](https://discord.gg/hEBGydj)
  - [Discussions diverses](https://discord.gg/pG2b9hP)
