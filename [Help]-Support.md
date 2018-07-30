@@ -22,5 +22,5 @@ Depending on the case, I can provide support via TeamViewer ;-)
 
  - [Installing MySB](https://discord.gg/fqUUGCT)
  - [Configuration of MySB](https://discord.gg/ysWEYFK)
- - [SGeneral use of MySB](https://discord.gg/DWWGEQp)
+ - [General use of MySB](https://discord.gg/DWWGEQp)
  - [Various discussions](https://discord.gg/rHFVcyw)
