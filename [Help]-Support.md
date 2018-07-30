@@ -1,8 +1,10 @@
 # Support - FR
 
-Un support est disponible à ceux qui en font la demande via l'application [Discord](https://discordapp.com/).
+Un support individuel est possible à ceux qui en font la demande via l'application [Discord](https://discordapp.com/) **uniqumenent** si vous _signalez_ votre installation.
+Vous devrez me fournir l'identiant de votre serveur _(cat etc/machine-id)_.
 
 Selon les cas, je peux peux fournir un support via TeamViewer ;-)
+
 
  - [Installation de MySB](https://discord.gg/dyDfujH)
  - [Configuration de MySB](https://discord.gg/sf58SJp)
@@ -11,7 +13,8 @@ Selon les cas, je peux peux fournir un support via TeamViewer ;-)
 
 # Support - EN
 
-Support is available to those who request it via the [Discord app](https://discordapp.com/).
+Individual support is available to those who request it via the [Discord app](https://discordapp.com/) **only** if you _report_ your installation.
+You will need to provide me with the identifier of your server _(cat etc/machine-id)_.
 
 Depending on the case, I can provide support via TeamViewer ;-)
 
