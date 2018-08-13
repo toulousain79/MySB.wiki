@@ -2,7 +2,7 @@
 
 Un support individuel est possible à ceux qui en font la demande via l'application [Discord](https://discordapp.com/) **uniquement** si vous _signalez_ votre installation.
 
-Vous devrez me fournir l'identiant de votre serveur _(cat etc/machine-id)_.
+Vous devrez me fournir l'identiant de votre serveur _(cat /etc/machine-id)_.
 
 Selon les cas, je peux peux fournir un support via TeamViewer ;-)
 
