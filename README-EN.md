@@ -15,7 +15,8 @@ A simple question, do you know who to connect to your server?
 ## Version
 
 * **Current version** _(stable)_: **v5.3**
-* Next version _(dev)_: _----_
+
+**v99.99** is the **development** branch. _DO NOT USE !!!_
 
 ## All prerequisites listed below are MANDATORY!
 

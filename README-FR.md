@@ -15,7 +15,8 @@ Une question simple, savez-vous qui se connecte à votre serveur ?
 ## Version
 
 * **Version actuelle** _(stable)_: **v5.3**
-* Prochaine version _(dev)_: _----_
+
+La version **v99.99** est la branche de **développement**. _NE PAS UTILISER !!!_
 
 ## Toutes les conditions préalables énumérées ci-dessous sont OBLIGATOIRES!
 
