@@ -14,7 +14,7 @@ A simple question, do you know who to connect to your server?
 
 ## Version
 
-* **Current version** _(stable)_: **v5.2**
+* **Current version** _(stable)_: **v5.3**
 * Next version _(dev)_: _----_
 
 ## All prerequisites listed below are MANDATORY!
@@ -26,11 +26,11 @@ A simple question, do you know who to connect to your server?
 * Encourage me by **following my project** ;-)
 
 ## Features & Services
-* **rTorrent** _(Rakshasa) v0.9.2 & v0.9.6 with SSL_
-* **libTorrrent** _(Rakshasa) v0.13.2 & v0.13.6_
+* **rTorrent** _(Rakshasa) v0.9.6 with SSL_
+* **libTorrrent** _(Rakshasa) v0.13.6_
 * **ruTorrent + official plugins**
 * **NginX** _(SSL, specific port and some customizations)_
-* **PHP5-FPM** _(php5-apcu, FastCGI, SSL)_
+* **PHP7-FPM**
 * **SFTP** _with Chroot_
 * **VSFTPd** _(FTP over TLS)_
 * **Postfix** with _(or without)_ SMTP authentication _(Gmail, Free, Ovh, Yahoo and Zoho)_
@@ -117,7 +117,7 @@ A simple question, do you know who to connect to your server?
 ====
 ## Changelog
 
-Take a look at [Changelog.md](https://github.com/toulousain79/MySB/blob/v5.2/Changelog.md), it's all there.
+Take a look at [Changelog.md](https://github.com/toulousain79/MySB/blob/v5.3/Changelog.md), it's all there.
 
 ## License
 

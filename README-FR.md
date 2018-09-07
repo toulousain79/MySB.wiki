@@ -14,7 +14,7 @@ Une question simple, savez-vous qui se connecte à votre serveur ?
 
 ## Version
 
-* **Version actuelle** _(stable)_: **v5.2**
+* **Version actuelle** _(stable)_: **v5.3**
 * Prochaine version _(dev)_: _----_
 
 ## Toutes les conditions préalables énumérées ci-dessous sont OBLIGATOIRES!
@@ -26,11 +26,11 @@ Une question simple, savez-vous qui se connecte à votre serveur ?
 * Encouragez-moi en **suivant** mon projet ;-)
 
 ## Caractéristiques et services
-* **rTorrent** _(Rakshasa) v0.9.2 & v0.9.6 avec SSL_
-* **libTorrrent** _(Rakshasa) v0.13.2 & v0.13.6_
+* **rTorrent** _(Rakshasa) v0.9.6 avec SSL_
+* **libTorrrent** _(Rakshasa) v0.13.6_
 * **ruTorrent + plugins officiels**
 * **NginX** _(SSL, port spécifique et certaines personnalisations)_
-* **PHP5-FPM** _(php5-apcu, FastCGI, SSL)_
+* **PHP7-FPM**
 * **SFTP** _avec Chroot_
 * **VSFTPd** _(FTP via TLS)_
 * **Postfix** avec _(ou sans)_ authentication SMTP _(Gmail, Free, Ovh, Yahoo and Zoho)_
@@ -117,7 +117,7 @@ Une question simple, savez-vous qui se connecte à votre serveur ?
 ====
 ## Changelog
 
-Jeter un coup d'œil à [Changelog.md](https://github.com/toulousain79/MySB/blob/v5.2/Changelog.md), tout est là.
+Jeter un coup d'œil à [Changelog.md](https://github.com/toulousain79/MySB/blob/v5.3/Changelog.md), tout est là.
 
 ## License
 
