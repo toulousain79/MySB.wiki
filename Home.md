@@ -21,6 +21,7 @@ Here you will find various guides and best practices for MySB.
 * [NextCloud](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-NextCloud)
 * [DNScrypt](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-Renew-DNScrypt-Resolvers)
 * [5% Reserved Blocks](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-Reserved-Blocks)
+* [Plex Media Server](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-Plex-Media-Server)
 
 ### Support
 [Support](https://github.com/toulousain79/MySB/wiki/%5BHelp%5D-Support)
