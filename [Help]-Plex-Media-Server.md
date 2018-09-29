@@ -31,4 +31,4 @@ Fill in the information as shown on the screenshots.
 4. Click on **Open**
 5. Log in
 
-Now, launch your browser with a **private session**, and type the address http://127.0.0.1:**8888**/web.
+Now, launch your browser with a **private session**, and type the address http://127.0.0.1:8888/web.
