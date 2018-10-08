@@ -6,9 +6,9 @@
 
 [![Faire un don](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=26PKHX8PGHLWG)
 
-MySB (My SeedBox) est une seedbox multi-utilisateurs pour un serveur dédié sous Debian 8 (Jessie) et pourrait être renommée MySSB, My Secured SeedBox.
+MySB (My SeedBox) est une seedbox multi-utilisateurs pour un serveur dédié sous Debian 9 (Stretch) et pourrait être renommée MySSB, My Secured SeedBox.
 Tout l'intérêt de MySB réside dans la sécurité via la gestion de listes de blocage d'IP avec PeerGuardian (ou rTorrent) pour les requêtes entrantes, ainsi que le cryptage des requêtes DNS grâce à DNScrypt-proxy pour les requêtes sortantes.
-Les connections SSL sont priorisées par rTorrent. La gestion des torrents est également simplifiée grâce à NextCloud et au portail MySB pour la synchronisation distante des données par Rsync ou FTPs.
+Les connections SSL sont priorisées par rTorrent. La gestion des torrents est également simplifiée grâce à NextCloud et au portail MySB pour la synchronisation distante des données par Rsync ou FTPs, ainsi que par la gestion des labels pour rTorrent.
 
 Une question simple, savez-vous qui se connecte à votre serveur ?
 
@@ -20,7 +20,7 @@ La version **v99.99** est la branche de **développement**. _NE PAS UTILISER !!!
 
 ## Toutes les conditions préalables énumérées ci-dessous sont OBLIGATOIRES!
 
-* **Conçu** pour **serveur dédié** uniquement avec **Debian Jessie** _(Ubuntu **N**'est **PAS** pris en charge)_
+* **Conçu** pour **serveur dédié** uniquement avec **Debian Stretch** _(Ubuntu **N**'est **PAS** pris en charge)_
 * Vous **devez** avoir un **noyau Debian standard**! Si vous ne pouvez pas installer un noyau **standard**, MySB **N**'est **PAS** pour vous... _(les **noyaux PVE** **ne** sont **pas** pris en charge)_
 * Vous devez avoir un serveur dédié **vierge** de toute installation.
 * Vous devez utiliser un nom d'hôte FQDN. c'est à dire sous la forme **monserveur.mondomaine.ext**.
@@ -105,13 +105,13 @@ La version **v99.99** est la branche de **développement**. _NE PAS UTILISER !!!
 ## Connaissance de Linux
 * **TOUS** vos noms d'utilisateur et votre mot de passe doivent être écrits **sans** espace.
 * **NE PAS** modifier n'importe quoi dans votre serveur, si vous avez un doute posez votre question avant.
-* **NE PAS** essayer de reconfigurer les paquets en utilisant d'autres tutoriels ou vous-même. Cela pourrait poser des problèmes quand vous mettrez à jour MySB.
+* **NE PAS** essayer de reconfigurer les paquets en utilisant d'autres tutoriels ou vous-même. Cela pourrait poser des problèmes quand vous mettrez à jour MySB. Ou même générer un dysfonctionnement de MySB.
 * **POUR METTRE A JOUR** votre système, utilisez la commande **MySB_UpgradeSystem**. _(Cette commande est comparable à apt-get update + apt-get upgrade)_
 
 ## Serveurs OVH _(OVH, KimSufi, SoYouStart)_
-* Utilisez le noyau de distribution **par défaut**. Dans votre interface de gestionnaire OVH, lorsque vous démarrez le processus d'installation, choisissez **Installation personnalisée** et **Utilisation du noyau de la distribution**.
+* Utilisez le noyau de distribution **par défaut**. Dans votre interface de gestion OVH, lorsque vous démarrez le processus d'installation, choisissez **Installation personnalisée** et **Utilisation du noyau de la distribution**.
 
-* Vous pouvez monitorer votre serveur, il faut simplement le spécifier lors de l'installation de MySB. **MAIS** il faut **désactiver** ce service dans l'interface OVH **avant** de l'installation de MySB. Si vous autorisez la surveillance avec MySB, les adresses IP de votre fournisseur seront **ajoutées** à la liste blanche globale (PeerGuardian, Fail2Ban, IPTables) et ces adresses **ne seront pas filtrées**.
+* Vous pouvez monitorer votre serveur. Il faut simplement le spécifier lors de l'installation de MySB. **MAIS** il faut **désactiver** ce service dans l'interface OVH **avant** l'installation de MySB. Si vous autorisez la surveillance avec MySB, les adresses IP de votre fournisseur seront **ajoutées** à la liste blanche globale (PeerGuardian, Fail2Ban, IPTables) et ces adresses **ne seront pas filtrées**.
 
 * Si vous laissez active la surveillance de votre serveur dans l'interface OVH **ET** que vous ne l'avez pas activé pendant l'installation de MySB, votre serveur pourra être **redémarré en mode de secours** par le personnel OVH... Si vous souhaitez utiliser le service de monitoring , alors vous **devez** d'abord le désactiver **AVANT** de démarrer l'installation de MySB. Vous pourrez le réactiver **APRÈS** la FIN de l'installation. Vous pouvez également désactiver le Real Time Monitoring (RTM), lire cette page. [Real Time Monitoring (RTM)](http://www.torrent-invites.com/showthread.php?t=39022)
 

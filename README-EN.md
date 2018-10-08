@@ -6,7 +6,7 @@
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=26PKHX8PGHLWG)
 
-MySB is a multi-user seedbox for dedicated server under Debian 8 (Jessie) and could be renamed MySSB, My Secured SeedBox.
+MySB is a multi-user seedbox for dedicated server under Debian 9 (Stretch) and could be renamed MySSB, My Secured SeedBox.
 All of MySB's interest lies in security through block list management with PeerGuardian (or rTorrent) for incoming requests, as well as encrypting DNS queries with DNScrypt-proxy for outbound requests.
 SSL connections are prioritized by rTorrent. Torrent management is also simplified with NextCloud and the MySB portal for remote data synchronization via Rsync or FTPs.
 
@@ -20,7 +20,7 @@ A simple question, do you know who to connect to your server?
 
 ## All prerequisites listed below are MANDATORY!
 
-* **Designed** for **dedicated server** only with **Debian Jessie** _(**Ubuntu** is **not supported**)_
+* **Designed** for **dedicated server** only with **Debian Stretch** _(**Ubuntu** is **not supported**)_
 * You **must** have a **standard Debian kernel** ! If you can not install a **Debian kernel**, then MySB is **not for you**... _(**PVE kernel** are not **supported**)_
 * You must have a **clean dedicated server**.
 * You must use an FQDN host name. that is, **myserver.mydomain.ext**.
