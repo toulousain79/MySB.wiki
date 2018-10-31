@@ -8,7 +8,7 @@ The link through the portal will only work if you have no active Plex session in
 
 If this link sends you back to your Plex session and your new server was not found, then try using the SSH tunnel.
 
-## With SSH tunnel avec Putty ou Kitty
+## With SSH tunnel with Putty or Kitty
 
 Start Putty or Kitty and follow this:
 
