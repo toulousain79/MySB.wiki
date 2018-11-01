@@ -4,7 +4,7 @@
 
 The link through the portal will only work if you have no active Plex session in your browser.
 
-The best way is to open thelink directly in private mode in your browser like the screenshot.
+The best way is to open the link directly in private mode in your browser like the screenshot with a right click on the link.
 
 You will be required to reconnect to MySB with your credentials before being redirected to the Plex configuration page.
 
