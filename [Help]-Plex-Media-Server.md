@@ -4,6 +4,10 @@
 
 The link through the portal will only work if you have no active Plex session in your browser.
 
+The best way is to open thelink directly in private mode in your browser like the screenshot.
+
+You will be required to reconnect to MySB with your credentials before being redirected to the Plex configuration page.
+
 ![Plex Link](img/Plex_via_portal.jpg)
 
 If this link sends you back to your Plex session and your new server was not found, then try using the SSH tunnel.
