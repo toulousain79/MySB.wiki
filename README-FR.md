@@ -32,8 +32,8 @@ La version **v99.99** est la branche de **développement**. _NE PAS UTILISER !!!
 * **ruTorrent + plugins officiels**
 * **NginX** _(SSL, port spécifique et certaines personnalisations)_
 * **PHP7-FPM**
-* **SFTP** _avec Chroot_
-* **VSFTPd** _(FTP via TLS)_
+* **sFTP** _avec Chroot_
+* **FTPs** _(FTP via TLS)_
 * **Postfix** avec _(ou sans)_ authentication SMTP _(Gmail, Free, Ovh, Yahoo and Zoho)_
 * **Seedbox-Manager** _(optionnel)_
 * **LoadAvg** _(analyse et surveillance du serveur)_
@@ -44,8 +44,8 @@ La version **v99.99** est la branche de **développement**. _NE PAS UTILISER !!!
 * **Tautulli (PlexPy)** _(si Plexmedia est installé)_
 * **Shell In A Box**
 * **Webmin** _(optionnel)_
-* **Partages Samba** pour chaque utilisateur _(via l'accès VPN)_
-* **Partages NFS** pour chaque utilisateur _(via l'accès VPN)_
+* **Partage Samba** pour chaque utilisateur _(via l'accès VPN)_
+* **Partage NFS** pour chaque utilisateur _(via l'accès VPN)_
 * **PeerGuardian** pour la gestion des listes de blocage _(optionnel mais **recommandé**)_
 * **DNScrypt-proxy** avec Bind9 en tant que cache DNS _(optionnel mais **recommandé**)_
 * **Let's Encrypt** _(obtention d'un certificat signé gratuit pour l'accès au portail MySB et de tous les services Web)_

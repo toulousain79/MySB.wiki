@@ -32,8 +32,8 @@ A simple question, do you know who to connect to your server?
 * **ruTorrent + official plugins**
 * **NginX** _(SSL, specific port and some customizations)_
 * **PHP7-FPM**
-* **SFTP** _with Chroot_
-* **VSFTPd** _(FTP over TLS)_
+* **sFTP** _with Chroot_
+* **FTPs** _(FTP over TLS)_
 * **Postfix** with _(or without)_ SMTP authentication _(Gmail, Free, Ovh, Yahoo and Zoho)_
 * **Seedbox-Manager** _(optionnal)_
 * **LoadAvg** _(server analytics and monitoring)_
