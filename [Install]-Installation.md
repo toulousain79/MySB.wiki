@@ -19,7 +19,7 @@ https://www.google.com/accounts/DisplayUnlockCaptcha
 ## How to install
 Just copy and paste those commands on your terminal.
 
-    wget --no-check-certificate -N https://raw.githubusercontent.com/toulousain79/MySB/v5.3/install/MySB_Install.bsh
+    wget --no-check-certificate -N https://raw.githubusercontent.com/toulousain79/MySB/v5.4/install/MySB_Install.bsh
 
 AND
 

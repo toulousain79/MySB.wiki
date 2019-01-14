@@ -14,7 +14,7 @@ A simple question, do you know who to connect to your server?
 
 ## Version
 
-* **Current version** _(stable)_: **v5.3**
+* **Current version** _(stable)_: **v5.4**
 
 **v99.99** is the **development** branch. _DO NOT USE !!!_
 
@@ -118,7 +118,7 @@ A simple question, do you know who to connect to your server?
 ====
 ## Changelog
 
-Take a look at [Changelog.md](https://github.com/toulousain79/MySB/blob/v5.3/Changelog.md), it's all there.
+Take a look at [Changelog.md](https://github.com/toulousain79/MySB/blob/v5.4/Changelog.md), it's all there.
 
 ## License
 
