@@ -2,9 +2,9 @@
 
 Un support individuel est possible à ceux qui en font la demande via l'application [Discord](https://discordapp.com/) **uniquement** si vous _signalez_ votre installation.
 
-Vous devrez me fournir l'identiant de votre serveur _(cat /etc/machine-id | sha256sum )_.
+Vous devrez me fournir identifiant de votre serveur _`(cat /etc/machine-id | sha256sum)`_.
 
-Selon les cas, je peux peux fournir un support via TeamViewer ;-)
+Selon les cas, je peux peux fournir un support via AnyDesk ;-)
 
 
  - [Installation de MySB](https://discord.gg/dyDfujH)
@@ -16,9 +16,9 @@ Selon les cas, je peux peux fournir un support via TeamViewer ;-)
 
 Individual support is available to those who request it via the [Discord app](https://discordapp.com/) **only** if you _report_ your installation.
 
-You will need to provide me with the identifier of your server _(cat /etc/machine-id | sha256sum )_.
+You will need to provide me with the identifier of your server _`(cat /etc/machine-id | sha256sum)`_.
 
-Depending on the case, I can provide support via TeamViewer ;-)
+Depending on the case, I can provide support via AnyDesk ;-)
 
  - [Installing MySB](https://discord.gg/fqUUGCT)
  - [Configuration of MySB](https://discord.gg/ysWEYFK)
