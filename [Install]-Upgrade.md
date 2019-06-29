@@ -1,4 +1,7 @@
+# Upgrade
+
 ## How to upgrade from previous version
+
 Use this command on your terminal.
 
 ```bash
@@ -9,7 +12,7 @@ MySB_UpgradeMe
 
 ![Upgrade v2.1 to v3.0](img/Upgrade_v2.1_to_v3.0_1.jpg)
 
-## Some problems ?
+## Some problems
 
 Please, execute the next comands:
 

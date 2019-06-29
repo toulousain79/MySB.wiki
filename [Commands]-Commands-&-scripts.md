@@ -1,6 +1,6 @@
-## Commands
+# Commands
 
-After installation, you can access the following commands to be used directly in the terminal (can used in the portal too).
+After installation, you can access the following commands to be used directly in the terminal _(can used in the portal too)_.
 
 - `MySB_ChangeUserPassword`
 - `MySB_CreateUser`

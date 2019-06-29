@@ -1,16 +1,19 @@
+# Portal - Screenshots
+
 Through the portal, access and manage all your services.
 
-### Home
+## Home
 
 ![Acceuil](img/Home.jpg)
 
-### Services
+## Services
 
 Only one address, all your services...
 
 ![Services](img/Menu_Services.jpg)
 
-### User personnal infos
+## User personnal infos
+
 * Change your password;
 * Restart your rTorrent session OR change your version _(works individually by user)_;
 * Manage your addresses _(IPv4 or hostname)_ for the IP restriction;
@@ -34,7 +37,8 @@ Only one address, all your services...
 
 ![Synchronizations](img/Synchronizations.jpg)
 
-### Trackers
+## Trackers
+
 All ruTorrent trackers are here, you can activate it here, or add yours.
 
 ![Menu trackers](img/Menu_Trackers.jpg)
@@ -43,14 +47,16 @@ All ruTorrent trackers are here, you can activate it here, or add yours.
 
 ![Add Trackers](img/Trackers_Add.jpg)
 
-### Blocklists
+## Blocklists
+
 Choose your blocklists...
 
 ![PeerGuardian Blocklists](img/PeerGuardian_BlockLists.jpg)
 
 ![rTorrentBlocklists](img/rTorrent_Blocklists.jpg)
 
-### Main User
+## Main User
+
 As main user, navigate to additional pages.
 
 ![Menu Main User](img/Menu_MainUser.jpg)

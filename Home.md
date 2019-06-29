@@ -4,13 +4,12 @@ Here you will find various guides and best practices for MySB.
 
 ## Documentation - FR
 
-* [v5.4](https://mysb.gitbook.io/doc/)
+* [v6.0](https://mysb.gitbook.io/doc/)
 
-## Installation / Upgrade / Uninstall
+## Installation / Upgrade
 
 * [Installation](https://github.com/toulousain79/MySB/wiki/%5BInstall%5D-Installation)
 * [Upgrade](https://github.com/toulousain79/MySB/wiki/%5BInstall%5D-Upgrade)
-* [Uninstall](https://github.com/toulousain79/MySB/wiki/%5BInstall%5D-Uninstall)
 * [Screenshots](https://github.com/toulousain79/MySB/wiki/%5BInstall%5D-Screenshots)
 
 ## Commands and scripts
