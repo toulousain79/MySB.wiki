@@ -12,7 +12,7 @@
 
 ## Partitioning
 
-The MySB installation directory _(ex: /opt/MySB)_ requires a minimum of **3 GB** of free space, **4 GB** recommended.
+The MySB installation directory _(ex: /opt/MySB)_ requires a minimum of **6 GB** of free space, **10 GB** recommended.
 
 ## SMTP authentification
 
