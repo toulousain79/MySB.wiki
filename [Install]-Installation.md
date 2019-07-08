@@ -1,4 +1,4 @@
-# Instalaltion
+# Installation
 
 ## Preamble
 
@@ -33,9 +33,6 @@ AND
 ```bash
 bash MySB_Install.bsh <fr|en>
 ```
-
-By default, the installation will run in the system language (English OR French).
-If you want to force a language, run the script as follows (from MySB v3.0).
 
 In english:
 
