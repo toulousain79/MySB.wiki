@@ -25,7 +25,7 @@ If you want to use GMAIL provider, maybe should you read this for authorize conn
 Just copy and paste those commands on your terminal.
 
 ```bash
-wget --no-check-certificate -N https://raw.githubusercontent.com/toulousain79/MySB/v6.0/install/MySB_Install.bsh
+wget --no-check-certificate -N https://raw.githubusercontent.com/toulousain79/MySB/v5.4/install/MySB_Install.bsh
 ```
 
 AND
