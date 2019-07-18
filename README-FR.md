@@ -73,7 +73,7 @@ La version **v99.99** est la branche de **développement**. _NE PAS UTILISER !!!
   - Prioriser les connexions sécurisées via SSL pour rTorrent _(dépend des trackers)_
   - Création automatique de plusieurs dossiers 'Watch' pour rTorrent _(Gestion via le portail MySB)_
   - Accès aux dossiers 'Watch' via FTPs, sFTP, Samba _(via OpenVPN)_ ou NextCloud _(interface web ou application cliente)_
-  - Cryptage des requêtes DNS sortantes grâce à DNScrypt-proxy
+  - Chiffrement des requêtes DNS sortantes grâce à DNScrypt-proxy
   - Sélection du type de tracker autorisé _(privés/semi-privés et/ou publique)_
   - Filtrage automatique de tous les .torrent ajouté pour désactiver les annonceurs bloqués par une liste de blocage
   - Système de mise à jour de votre Seedbox
