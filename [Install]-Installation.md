@@ -20,7 +20,7 @@ If you want to use GMAIL provider, maybe should you read this for authorize conn
 
 <https://www.google.com/accounts/DisplayUnlockCaptcha>
 
-## How to install
+<!-- ## How to install
 
 Just copy and paste those commands on your terminal.
 
@@ -54,6 +54,6 @@ bash MySB_Install.bsh fr
 screen -x MySB_bsh
 ```
 
-**NOTE:** Beware, during installation, the SSH port will be changed. If a port session 22 does not work, try with the new port that you have selected.
+**NOTE:** Beware, during installation, the SSH port will be changed. If a port session 22 does not work, try with the new port that you have selected. -->
 
 [Screenshots](https://github.com/toulousain79/MySB/wiki/%5BInstall%5D-Screenshots)
