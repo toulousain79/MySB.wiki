@@ -13,7 +13,6 @@ Here you will find various guides and best practices for MySB.
 
 * [Installation](https://github.com/toulousain79/MySB/wiki/%5BInstall%5D-Installation)
 * [Upgrade](https://github.com/toulousain79/MySB/wiki/%5BInstall%5D-Upgrade)
-
 * [Screenshots](https://github.com/toulousain79/MySB/wiki/%5BInstall%5D-Screenshots)
 
 ## Commands and scripts
