@@ -22,7 +22,7 @@ Une question simple, savez-vous qui se connecte à votre serveur ?
 
 ### Version
 
-- **Version actuelle** _(stable)_: **v7.0**
+- **Version actuelle** _(stable)_: **v7.1**
 
 La version **v99.99** est la branche de **développement**. _NE PAS UTILISER !!!_
 
@@ -134,7 +134,7 @@ La version **v99.99** est la branche de **développement**. _NE PAS UTILISER !!!
 
 ## Changelog
 
-Jeter un coup d'œil à [Changelog.md](https://github.com/toulousain79/MySB/blob/v7.0/Changelog.md), tout est là.
+Jeter un coup d'œil à [Changelog.md](https://github.com/toulousain79/MySB/blob/v7.1/Changelog.md), tout est là.
 
 ## License
 
