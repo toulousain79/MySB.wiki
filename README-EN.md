@@ -10,7 +10,7 @@
 
 [![Donate](https://img.shields.io/badge/Paypal-Donate-blue.svg?style=plastic&logo=paypal)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=W23FUB5NNXLR4) [![Donate](https://img.shields.io/badge/BitCoin-Donate-orange.svg?style=plastic&logo=bitcoin)](https://www.blockchain.com/btc/payment_request?address=1HtuGsnSsGoUz7DmRbDLCFnRc41jYEY2FE)
 
-MySB _(My SeedBox)_ is a project to install a secure multi-user SeedBox for a dedicated Debian 9 server _(Stretch)_, and could be renamed MySSB, My Secured SeedBox.
+MySB _(My SeedBox)_ is a project to install a secure multi-user SeedBox for a dedicated Debian 10 server _(Buster)_, and could be renamed MySSB, My Secured SeedBox.
 
 All of MySB's interest lies in security through the management of IP blocking lists with PeerGuardian _(or rTorrent)_ for incoming requests, as well as securing DNS queries through DNScrypt-proxy for outgoing requests.
 
@@ -36,8 +36,8 @@ A simple question, do you know who connects to your server ?
 
 ### Features & Services
 
-- **rTorrent** _(Rakshasa) v0.9.6 & v0.9.7 with SSL_
-- **libTorrrent** _(Rakshasa) v0.13.6 & v0.13.7_
+- **rTorrent** _(Rakshasa) v0.9.7 & v0.9.8 with SSL_
+- **libTorrrent** _(Rakshasa) v0.13.7 & v0.13.8_
 - **ruTorrent + official plugins**
 - **NginX** _(SSL, specific port and some customizations)_
 - **PHP7.1-FPM**
