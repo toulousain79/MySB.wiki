@@ -36,11 +36,11 @@ La version **v99.99** est la branche de **développement**. _NE PAS UTILISER !!!
 
 ### Caractéristiques et services
 
-- **rTorrent** _(Rakshasa) v0.9.6 & v0.9.7 avec SSL_
-- **libTorrrent** _(Rakshasa) v0.13.6 & v0.13.7_
+- **rTorrent** _(Rakshasa) v0.9.7 & v0.9.8 avec SSL_
+- **libTorrrent** _(Rakshasa) v0.13.7 & v0.13.8_
 - **ruTorrent + plugins officiels**
 - **NginX** _(SSL, port spécifique et certaines personnalisations)_
-- **PHP7.1-FPM**
+- **PHP7.3-FPM**
 - **sFTP** _avec Chroot_
 - **FTPs** _(FTP via TLS)_
 - **Postfix** avec _(ou sans)_ authentication SMTP _(Gmail, Free, Ovh, Yahoo et Zoho)_
