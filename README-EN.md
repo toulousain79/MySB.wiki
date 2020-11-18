@@ -22,7 +22,7 @@ A simple question, do you know who connects to your server ?
 
 ### Version
 
-- **Current version** _(stable)_: **v7.3**
+- **Current version** _(stable)_: **v7.2**
 
 **v99.99** is the **development** branch. _DO NOT USE !!!_
 
@@ -134,7 +134,7 @@ A simple question, do you know who connects to your server ?
 
 ## Changelog
 
-Take a look at [Changelog.md](https://github.com/toulousain79/MySB/blob/v7.3/Changelog.md), it's all there.
+Take a look at [Changelog.md](https://github.com/toulousain79/MySB/blob/v7.2/Changelog.md), it's all there.
 
 ## License
 
